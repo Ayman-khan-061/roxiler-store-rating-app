@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+}
+
+
+h1 {
+  color: #333;
+}
+
+input,
+select {
+  width: 300px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 0 8px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+h2 {
+  color: #444;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h2,
+.card h3 {
+  margin: 5px 0;
+}
+.form-container {
+  background: white;
+  width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+.form-container button {
+  display: block;
+  width: 300px;
+  margin: 15px auto;
+}
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #2563eb;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 10px 0;
+  background: transparent;
+  border: 1px solid white;
+}
+
+.sidebar button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+}
+.cards-container {
+  display: flex;
+  gap: 20px;
+}
